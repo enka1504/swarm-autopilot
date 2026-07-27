@@ -1,0 +1,22 @@
+{
+  "manifest_version": "submission_manifest.v1",
+  "repo_layout_rules": {
+    "manifest_path": "submission_manifest.json",
+    "readme_path": "README.md",
+    "artifacts_dir": "artifacts",
+    "artifact_extension": ".zip"
+  },
+  "artifacts": [
+    {
+      "family_id": "cf_swarm_autopilot",
+      "interface_version": "submission_zip.v1",
+      "artifact_path": "artifacts/cf_swarm_autopilot/submission.zip",
+      "sha256": "0a3aa1e836ee913e6c7bd49abeb9c842210a04722def59b3094159fa0d41ba7e",
+      "size_bytes": 3355164,
+      "metadata": {
+        "packaged_with": "swarm_cli",
+        "source_dir_name": "v51_src"
+      }
+    }
+  ]
+}
